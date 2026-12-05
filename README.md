@@ -1,0 +1,118 @@
+# DotCart
+
+A full stack e-commerce web application built with React 19, Redux Toolkit, React Router, Node.js, Express and MongoDB.
+
+## Features
+
+- Browse, search and filter products
+- Command bar search that understands simple phrases like "keyboard under 5000"
+- Cart with Undo toast, stock limits and a free shipping bar
+- Guest checkout and checkout with an account
+- Four payment choices: cash on delivery, Easypaisa, JazzCash and bank transfer
+- Safe stock handling (atomic stock update with rollback) and server-side price checks
+- Guest order tracking with order number and phone number
+- Claim a guest order into your account
+- Login and register with JWT and a strong password rule
+- Admin dashboard: manage products, restock, manage orders, check payments and see sales stats
+- Dark and light theme
+- Receipt style order page that prints cleanly on A4
+- Mobile friendly design and reduced motion support
+
+## Tech Stack
+
+**Frontend:** React 19, Vite, Redux Toolkit, React Router DOM, plain CSS
+
+**Backend:** Node.js, Express, Mongoose
+
+**Database:** MongoDB
+
+**Auth:** JSON Web Tokens (JWT) and password hashing
+
+## Project Structure
+
+```
+dotcart/
+├── backend/     Express API, models, routes, seed script
+├── frontend/    React app (Vite)
+├── screenshots/ Images used in this README
+└── README.md
+```
+
+## How to Run
+
+### Requirements
+
+- Node.js installed
+- A MongoDB database (local or MongoDB Atlas)
+
+### 1. Backend
+
+```bash
+cd backend
+npm install
+```
+
+Copy `.env.example` to `.env` and fill in the values:
+
+```
+PORT=5000
+MONGO_URI=your_mongodb_connection_string
+JWT_SECRET=your_secret_key
+CLIENT_URL=http://localhost:5173
+```
+
+Then run:
+
+```bash
+npm run seed
+npm run dev
+```
+
+The API starts on http://localhost:5000
+
+### 2. Frontend
+
+Open a second terminal:
+
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Open the address shown by Vite (usually http://localhost:5173). In development the Vite server forwards every `/api` request to port 5000.
+
+## Demo Accounts
+
+These accounts are created by `npm run seed`.
+
+| Role  | Email               | Password |
+|-------|---------------------|----------|
+| Admin | admin@dotcart.com   | admin123 |
+| User  | talha@dotcart.com   | talha123 |
+
+## API Overview
+
+All paths start with `/api`.
+
+| Area     | Examples                                                              |
+|----------|-----------------------------------------------------------------------|
+| Auth     | `POST /auth/register`, `POST /auth/login`, `GET /auth/me`             |
+| Products | `GET /products`, `GET /products/:idOrSlug`, admin: `POST`, `PUT`, `DELETE` |
+| Orders   | `POST /orders`, `GET /orders/track`, `PATCH /orders/claim`, `GET /orders/mine`, admin: `GET /orders`, `GET /orders/stats`, `PATCH /orders/:id` |
+
+## Screenshots
+
+| Home | Shop and search |
+|------|-----------------|
+| ![Home](screenshots/home.png) | ![Shop](screenshots/shop.png) |
+
+| Checkout | Admin dashboard |
+|----------|-----------------|
+| ![Checkout](screenshots/checkout.png) | ![Admin](screenshots/admin.png) |
+
+## Author
+
+**Muhammad Talha**
+BS Computer Science, National University of Modern Languages (NUML)
+Course: Web Engineering (Open Ended Lab)
