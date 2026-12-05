@@ -52,11 +52,10 @@ cd backend
 npm install
 ```
 
-Copy `.env.example` to `.env` and fill in the values:
 
 ```
 PORT=5000
-MONGO_URI=your_mongodb_connection_string
+MONGO_URI=mongodb_connection_string
 JWT_SECRET=your_secret_key
 CLIENT_URL=http://localhost:5173
 ```
