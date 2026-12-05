@@ -105,6 +105,9 @@ All paths start with `/api`.
 ### Home page
 ![Home page](screenshots/home.png)
 
+### Shop page
+![Shop](screenshots/shop.png)
+
 ### Checkout
 ![Checkout](screenshots/checkout.png)
 
