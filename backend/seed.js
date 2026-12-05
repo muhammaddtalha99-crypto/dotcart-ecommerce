@@ -108,8 +108,8 @@ async function seed() {
   await Promise.all([Product.deleteMany(), User.deleteMany(), Order.deleteMany()]);
 
   await Product.insertMany(products);
-  await User.create({ name: 'Admin', email: 'admin@dotcart.com', password: 'admin123', role: 'admin' });
-  await User.create({ name: 'Muhammad Talha', email: 'talha@dotcart.com', password: 'talha123' });
+  await User.create({ name: 'Muhammad Talha', email: 'admin@dotcart.com', password: 'admin123', role: 'admin' });
+  await User.create({ name: 'Talha Customer', email: 'talha@dotcart.com', password: 'talha123' });
 
   console.log(`Seeded ${products.length} products + 2 users`);
   console.log('Admin login -> admin@dotcart.com / admin123');

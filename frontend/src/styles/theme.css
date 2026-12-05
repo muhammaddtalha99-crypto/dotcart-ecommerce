@@ -1,8 +1,3 @@
-/* =====================================================
-   DotCart  |  GOLD theme  (replace the whole file)
-   Fonts: Playfair Display (headings), Inter (body),
-          JetBrains Mono (small tags only)
-   ===================================================== */
 :root {
   --font-display: 'Playfair Display', Georgia, serif;
   --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;

@@ -61,7 +61,8 @@ const Receipt = ({ order, tracking = false }) => {
   };
 
   const date = new Date(order.createdAt);
-  const firstName = order.customer.name.trim().split(" ")[0];
+  // const firstName = order.customer.name.trim().split(" ")[0];
+  const firstName = order.customer.name.trim();
   const units = order.items.reduce((s, i) => s + i.qty, 0);
 
   return (
