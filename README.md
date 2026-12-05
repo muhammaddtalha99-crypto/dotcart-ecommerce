@@ -52,11 +52,10 @@ cd backend
 npm install
 ```
 
-Copy `.env.example` to `.env` and fill in the values:
 
 ```
 PORT=5000
-MONGO_URI=your_mongodb_connection_string
+MONGO_URI=mongodb_connection_string
 JWT_SECRET=your_secret_key
 CLIENT_URL=http://localhost:5173
 ```
@@ -103,13 +102,35 @@ All paths start with `/api`.
 
 ## Screenshots
 
-| Home | Shop and search |
-|------|-----------------|
-| ![Home](screenshots/home.png) | ![Shop](screenshots/shop.png) |
+### Home page
+![Home page](screenshots/home.png)
 
-| Checkout | Admin dashboard |
-|----------|-----------------|
-| ![Checkout](screenshots/checkout.png) | ![Admin](screenshots/admin.png) |
+### Shop page
+![Shop](screenshots/shop.png)
+
+### Checkout
+![Checkout](screenshots/checkout.png)
+
+### Checkout review
+![Checkout review](screenshots/checkout_review.png)
+
+### Order receipt
+![Order receipt](screenshots/checkout_receipt.png)
+
+### Customer account
+![Customer account](screenshots/customer_account.png)
+
+### Admin dashboard
+![Admin dashboard](screenshots/admin_dashboard.png)
+
+### Admin products
+![Admin products](screenshots/admin_products.png)
+
+### Admin orders
+![Admin orders](screenshots/admin_orders.png)
+
+### Admin account
+![Admin account](screenshots/admin_account.png)
 
 ## Author
 
